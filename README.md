@@ -1,1 +1,26 @@
 # set-types
+#all set methods
+seta ={10,20,30,40}
+setb ={30,40,50,60}
+seta.add(70)
+print(seta)
+setb.update([80,90])
+print(setb)
+seta.remove(20)
+print(seta)
+setb.discard(100)
+print(setb)
+setc=seta.copy()
+print(seta)
+setb.pop()
+print(setb)
+print(seta|setb)
+print(seta&setb)
+print(seta-setb)
+print(seta^setb)
+print(seta.issubset(setb))
+print(seta.issuperset(setb))
+print(seta.isdisjoint(setb))
+seta.clear()
+print(len(seta))
+print(setc)
